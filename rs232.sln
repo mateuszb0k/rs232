@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "rs232", "rs232\rs232.csproj", "{F63E5C4D-8301-4031-AE2C-00CE9095FBDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F63E5C4D-8301-4031-AE2C-00CE9095FBDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F63E5C4D-8301-4031-AE2C-00CE9095FBDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F63E5C4D-8301-4031-AE2C-00CE9095FBDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F63E5C4D-8301-4031-AE2C-00CE9095FBDC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {840CBD9F-D8E4-4EAE-B8C7-C9DFB8A16188}
+	EndGlobalSection
+EndGlobal

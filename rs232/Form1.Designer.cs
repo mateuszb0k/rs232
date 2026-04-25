@@ -33,7 +33,7 @@
             button1 = new Button();
             txt_msg = new TextBox();
             groupBox2 = new GroupBox();
-            textBox2 = new TextBox();
+            txt_decoded = new TextBox();
             label1 = new Label();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
@@ -44,27 +44,31 @@
             groupBox1.Controls.Add(textBox1);
             groupBox1.Controls.Add(button1);
             groupBox1.Controls.Add(txt_msg);
-            groupBox1.Location = new Point(42, 61);
+            groupBox1.Location = new Point(60, 102);
+            groupBox1.Margin = new Padding(4, 5, 4, 5);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(345, 383);
+            groupBox1.Padding = new Padding(4, 5, 4, 5);
+            groupBox1.Size = new Size(493, 638);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Sender";
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(20, 115);
+            textBox1.Location = new Point(29, 192);
+            textBox1.Margin = new Padding(4, 5, 4, 5);
             textBox1.Multiline = true;
             textBox1.Name = "textBox1";
             textBox1.ReadOnly = true;
-            textBox1.Size = new Size(302, 154);
+            textBox1.Size = new Size(430, 254);
             textBox1.TabIndex = 2;
             // 
             // button1
             // 
-            button1.Location = new Point(247, 295);
+            button1.Location = new Point(353, 492);
+            button1.Margin = new Padding(4, 5, 4, 5);
             button1.Name = "button1";
-            button1.Size = new Size(75, 23);
+            button1.Size = new Size(107, 38);
             button1.TabIndex = 1;
             button1.Text = "Send";
             button1.UseVisualStyleBackColor = true;
@@ -72,49 +76,56 @@
             // 
             // txt_msg
             // 
-            txt_msg.Location = new Point(20, 22);
+            txt_msg.Location = new Point(29, 37);
+            txt_msg.Margin = new Padding(4, 5, 4, 5);
             txt_msg.Multiline = true;
             txt_msg.Name = "txt_msg";
-            txt_msg.Size = new Size(302, 87);
+            txt_msg.Size = new Size(430, 142);
             txt_msg.TabIndex = 0;
             txt_msg.TextChanged += textBox1_TextChanged;
             // 
             // groupBox2
             // 
-            groupBox2.Controls.Add(textBox2);
-            groupBox2.Location = new Point(927, 61);
+            groupBox2.Controls.Add(txt_decoded);
+            groupBox2.Location = new Point(1324, 102);
+            groupBox2.Margin = new Padding(4, 5, 4, 5);
             groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(345, 383);
+            groupBox2.Padding = new Padding(4, 5, 4, 5);
+            groupBox2.Size = new Size(493, 638);
             groupBox2.TabIndex = 1;
             groupBox2.TabStop = false;
             groupBox2.Text = "Reciever";
             // 
-            // textBox2
+            // txt_decoded
             // 
-            textBox2.Location = new Point(23, 22);
-            textBox2.Multiline = true;
-            textBox2.Name = "textBox2";
-            textBox2.ReadOnly = true;
-            textBox2.Size = new Size(302, 87);
-            textBox2.TabIndex = 1;
+            txt_decoded.Location = new Point(33, 37);
+            txt_decoded.Margin = new Padding(4, 5, 4, 5);
+            txt_decoded.Multiline = true;
+            txt_decoded.Name = "txt_decoded";
+            txt_decoded.ReadOnly = true;
+            txt_decoded.Size = new Size(430, 142);
+            txt_decoded.TabIndex = 1;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(616, 64);
+            label1.Location = new Point(880, 107);
+            label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(38, 15);
+            label1.Size = new Size(142, 25);
             label1.TabIndex = 2;
-            label1.Text = "label1";
+            label1.Text = "RS232 simulator";
+            label1.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1284, 637);
+            ClientSize = new Size(1834, 1062);
             Controls.Add(label1);
             Controls.Add(groupBox2);
             Controls.Add(groupBox1);
+            Margin = new Padding(4, 5, 4, 5);
             Name = "Form1";
             Text = "Form1";
             groupBox1.ResumeLayout(false);
@@ -132,7 +143,7 @@
         private GroupBox groupBox2;
         private Button button1;
         private TextBox textBox1;
-        private TextBox textBox2;
+        private TextBox txt_decoded;
         private Label label1;
     }
 }

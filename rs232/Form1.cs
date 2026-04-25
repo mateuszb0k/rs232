@@ -37,10 +37,10 @@ namespace rs232
             this.textBox1.Text = encode(txt_msg.Text);
         }
 
+        // send button
         private void button1_Click(object sender, EventArgs e)
         {
-
-
+            decode(textBox1.Text);
         }
 
         private void textBox2_TextChanged(object sender, EventArgs e)
@@ -70,6 +70,38 @@ namespace rs232
                 encoded += "11";
             }
             return encoded;
+        }
+
+        private void decode(string encoded_msg)
+        {
+            string decoded = "";
+            
+            for (int i = 0; i < encoded_msg.Length; i += 11)
+            {
+                // skipping damaged frames
+                if (encoded_msg[i] != '0' || 
+                    encoded_msg[i + 9] != '1' || 
+                    encoded_msg[i + 10] != '1') continue;
+
+                int letter_code = 0;
+
+                for (int j = i + 8; j >= i + 1; --j)
+                {
+                    if (encoded_msg[j] == '1')
+                    {
+                        letter_code <<= 1;
+                        letter_code |= 0x01;
+                        
+                    }
+                    else
+                    {
+                        letter_code <<= 1;
+                    }
+                }
+                decoded +=  ((char)letter_code).ToString() + "";
+            }
+            txt_decoded.Text = decoded;
+
         }
     }
 }

@@ -27,10 +27,12 @@ namespace rs232
             int PreviousSelection = txt_msg.SelectionStart;
             for (int i = 0; i < profanities.Count; i++)
             {
-                if (txt_msg.Text.Contains(profanities[i]))
+                String txt_msg_msg = txt_msg.Text.ToLower();
+
+                if (txt_msg_msg.Contains(profanities[i]))
                 {
                     String censored = new String('*', profanities[i].Length);
-                    txt_msg.Text = txt_msg.Text.Replace(profanities[i], censored);
+                    txt_msg.Text = txt_msg_msg.Replace(profanities[i], censored);
                     txt_msg.SelectionStart = PreviousSelection;
                 }
             }
